@@ -1,14 +1,22 @@
 /* Muuka's design language, for the web: warm stone page, white grouped
    cards with inset 1px dividers, Manrope, the 34pt title block, the tick
    row, and tiles as navigation. Light and dark, like the app. */
+/* Self-hosted face (Google Fonts' latin builds, WOFF2): Manrope variable 500–800. No third-party CSS. */
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: swap; src: url(fonts/manrope-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; font-display: swap; src: url(fonts/manrope-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 :root {
   --ink: #18181b;
   --on-ink: #ffffff;
-  --muted: #6e6e6e;
+  --muted: #666666;
   --bg: #eae7e2;
   --card: #ffffff;
   --divider: #e2dfd9;
   --track: #f0eeeb;
+  --lime: #d9ed92;
+  --lime-rgb: 217, 237, 146;
+  --glow: rgba(217, 237, 146, 0.6);
+  --radius: 20px;
+  --ease-clock: cubic-bezier(0.25, 1, 0.5, 1);
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -19,6 +27,7 @@
     --card: #1f1d1a;
     --divider: #2e2b27;
     --track: #2a2825;
+    --glow: rgba(217, 237, 146, 0.16);
   }
 }
 * { box-sizing: border-box; }

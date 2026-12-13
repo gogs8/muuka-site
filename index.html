@@ -2,48 +2,263 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muuka — Support</title>
-<meta name="description" content="Help and contact for Muuka, the app that keeps track of the bills you pay.">
-<meta name="color-scheme" content="light dark">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muuka — Every bill, marked as paid</title>
+<meta name="description" content="A quiet iPhone app that keeps the record of the bills you pay each month: still unpaid, marked paid, kept for the year. Free. No bank connection.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#EAE7E2">
+<meta name="apple-itunes-app" content="app-id=6813149654">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muuka">
+<meta property="og:title" content="Muuka — Every bill, marked as paid">
+<meta property="og:description" content="You already pay your bills. Muuka just remembers that you did. Free on the App Store, no bank connection, no ads.">
+<meta property="og:url" content="https://gogs8.github.io/muuka-site/">
+<meta property="og:image" content="https://gogs8.github.io/muuka-site/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muuka Home on an iPhone: the bills still unpaid this month.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gogs8.github.io/muuka-site/">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css">
+<script>
+(function (d) {
+  var h = d.documentElement; h.className += ' js';
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  h.className += ' armed';
+  var go = function () { requestAnimationFrame(function () { requestAnimationFrame(function () { h.className += ' go'; }); }); };
+  Promise.race([Promise.all([d.fonts.load('800 1em Manrope'), d.fonts.load('500 1em Manrope')]), new Promise(function (r) { setTimeout(r, 300); })]).then(go, go);
+})(document);
+</script>
+<script src="page.js" defer onerror="document.documentElement.classList.remove('js','armed')"></script>
 </head>
 <body>
+
+<nav class="pill" aria-label="Site">
+  <a class="pill__brand" href="#top" aria-label="Muuka, back to top"><i aria-hidden="true"></i>Muuka</a>
+  <a class="pill__item pill__item--how" href="#routine">How it works</a>
+  <a class="pill__item" href="support.html">Support</a>
+  <a class="pill__cta" href="https://apps.apple.com/app/muuka/id6813149654" aria-label="Muuka on the App Store">App Store</a>
+</nav>
+
 <main>
-  <a class="brand" href="./"><b>Muuka</b><span id="today"></span></a>
-  <h1>Support</h1>
-  <p class="subtitle">Help, answers and a way to reach us</p>
-  <div class="ticks" aria-hidden="true"><i class="on" style="animation-delay:0ms"></i><i class="on" style="animation-delay:9ms"></i><i class="on" style="animation-delay:18ms"></i><i class="on" style="animation-delay:27ms"></i><i class="on" style="animation-delay:36ms"></i><i class="on" style="animation-delay:45ms"></i><i class="on" style="animation-delay:54ms"></i><i class="on" style="animation-delay:63ms"></i><i class="on" style="animation-delay:72ms"></i><i class="on" style="animation-delay:81ms"></i><i class="on" style="animation-delay:90ms"></i><i class="on" style="animation-delay:99ms"></i><i class="on" style="animation-delay:108ms"></i><i class="on" style="animation-delay:117ms"></i><i class="on" style="animation-delay:126ms"></i><i class="on" style="animation-delay:135ms"></i><i class="on" style="animation-delay:144ms"></i><i class="on" style="animation-delay:153ms"></i><i class="on" style="animation-delay:162ms"></i><i class="on" style="animation-delay:171ms"></i><i class="on" style="animation-delay:180ms"></i><i class="on" style="animation-delay:189ms"></i><i class="on" style="animation-delay:198ms"></i><i class="on" style="animation-delay:207ms"></i><i class="on" style="animation-delay:216ms"></i><i class="on" style="animation-delay:225ms"></i><i class="on" style="animation-delay:234ms"></i><i class="on" style="animation-delay:243ms"></i><i class="on" style="animation-delay:252ms"></i><i class="on" style="animation-delay:261ms"></i><i class="on" style="animation-delay:270ms"></i><i class="on" style="animation-delay:279ms"></i><i class="on" style="animation-delay:288ms"></i><i class="on" style="animation-delay:297ms"></i><i class="on" style="animation-delay:306ms"></i><i class="on" style="animation-delay:315ms"></i><i class="on" style="animation-delay:324ms"></i><i class="on" style="animation-delay:333ms"></i><i class="on" style="animation-delay:342ms"></i><i class="on" style="animation-delay:351ms"></i><i class="on" style="animation-delay:360ms"></i><i class="on" style="animation-delay:369ms"></i><i class="on" style="animation-delay:378ms"></i><i class="on" style="animation-delay:387ms"></i><i class="on" style="animation-delay:396ms"></i><i class="on" style="animation-delay:405ms"></i><i class="on" style="animation-delay:414ms"></i><i class="on" style="animation-delay:423ms"></i><i class="on" style="animation-delay:432ms"></i><i class="on" style="animation-delay:441ms"></i><i class="on" style="animation-delay:450ms"></i><i class="on" style="animation-delay:459ms"></i><i class="on" style="animation-delay:468ms"></i><i class="on" style="animation-delay:477ms"></i><i class="on" style="animation-delay:486ms"></i><i class="on" style="animation-delay:495ms"></i><i class="on" style="animation-delay:504ms"></i><i class="on" style="animation-delay:513ms"></i><i class="on" style="animation-delay:522ms"></i><i class="on" style="animation-delay:531ms"></i><i class="on" style="animation-delay:540ms"></i><i class="on" style="animation-delay:549ms"></i><i class="on" style="animation-delay:558ms"></i><i class="on" style="animation-delay:567ms"></i><i class="on" style="animation-delay:576ms"></i><i class="on" style="animation-delay:585ms"></i><i class="on" style="animation-delay:594ms"></i><i class="on" style="animation-delay:603ms"></i><i class="on" style="animation-delay:612ms"></i><i class="on" style="animation-delay:621ms"></i><i class="on" style="animation-delay:630ms"></i><i class="on" style="animation-delay:639ms"></i><i class="on" style="animation-delay:648ms"></i><i class="on" style="animation-delay:657ms"></i><i class="on" style="animation-delay:666ms"></i><i class="on" style="animation-delay:675ms"></i><i class="on" style="animation-delay:684ms"></i><i class="on" style="animation-delay:693ms"></i><i class="on" style="animation-delay:702ms"></i><i class="on" style="animation-delay:711ms"></i><i class="on" style="animation-delay:720ms"></i><i class="on" style="animation-delay:729ms"></i><i class="on" style="animation-delay:738ms"></i><i class="on" style="animation-delay:747ms"></i><i class="on" style="animation-delay:756ms"></i><i class="on" style="animation-delay:765ms"></i><i class="on" style="animation-delay:774ms"></i><i class="on" style="animation-delay:783ms"></i></div>
-  <nav class="tiles">
-    <a class="tile on" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4.2-7.6"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8"/><path d="M12 17h.01"/></svg><span><b>Support</b><small>Help and contact</small></span></a>
-    <a class="tile" href="privacy.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Privacy</b><small>What is stored</small></span></a>
-  </nav>
-  <div class="head"><h2>Get in touch</h2><span>Replies within a few days</span></div>
-  <div class="group">
-    <div class="row plain">
-      <p>A question, a problem or an idea. A short note on what you did and what you saw helps a lot.</p>
-      <a class="pill" href="mailto:leelo.studio@gmail.com">leelo.studio@gmail.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h12"/><path d="M12 6l6 6-6 6"/></svg></a>
+
+<!-- S1 Hero -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="hero__stack">
+    <p class="eyebrow">Bill tracker for iPhone</p>
+    <h1 class="h1" id="h1">Every bill,<br><span class="h1__line">marked as <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path class="mark__arrow" d="M6 12h12M12 6l6 6-6 6"/><path class="mark__check" d="M5 12l5 5 10-10"/></svg></span>paid.</span></h1>
+    <p class="lead">You already pay your bills. Muuka just remembers that you did.</p>
+    <a class="badge" href="https://apps.apple.com/app/muuka/id6813149654" aria-label="Download Muuka on the App Store"><img src="img/app-store-badge.svg" width="144" height="48" alt=""></a>
+    <p class="trust">Free · No bank connection · No ads</p>
+  </div>
+  <div class="hero__stage">
+    <div class="hero__phone">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="phone">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/home.webp?v=2" srcset="img/screens/home.webp?v=2 786w, img/screens/home@3x.webp?v=2 1179w" sizes="(min-width: 768px) 366px, 266px" width="786" height="1704" fetchpriority="high" decoding="async" alt="Muuka Home: the bills still unpaid this month, each with its amount and due day."></div></div>
+      </div>
     </div>
   </div>
+</section>
 
-  <div class="head"><h2>Common questions</h2><span>6</span></div>
-  <div class="group">
-    <div class="row"><b>How do I mark a bill as paid?</b><p>On Home, swipe the bill to the right, or tap it. Confirm the amount and it moves to Paid.</p></div>
-    <div class="row"><b>I marked the wrong bill. How do I undo it?</b><p>Open Paid, tap the bill, and choose “Mark as unpaid”.</p></div>
-    <div class="row"><b>A bill does not apply this month.</b><p>Tap the bill on Home and choose “I don't have to pay this month”. It comes back next month.</p></div>
-    <div class="row"><b>How do I stop tracking a bill without losing its history?</b><p>Hold the bill to edit it, then choose “Stop tracking”. You can bring it back from Settings.</p></div>
-    <div class="row"><b>Will I lose my bills if I change phones?</b><p>Not if you sign in. Open Settings, Account, and use Sign in with Apple. Your bills then follow your Apple account.</p></div>
-    <div class="row"><b>How do I delete everything?</b><p>Settings, Account, Delete account. This removes every bill, payment and plan for good.</p></div>
+<!-- S2 The routine: ink panel, sticky stage, four sentinels -->
+<section class="routine" id="routine" aria-labelledby="h-routine">
+  <div class="routine__panel">
+    <div class="routine__grid">
+      <div class="routine__text">
+        <p class="eyebrow mono">How it works</p>
+        <h2 class="h2 routine__h2" id="h-routine">Paid a bill? Mark it.</h2>
+        <p class="body routine__body">Every bill is a row. Paid it? Swipe it right and it keeps the day. Not this month? Skip it. What is left stays in plain sight.</p>
+        <ul class="legend" aria-hidden="true">
+          <li><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12l5 5 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Marked paid</li>
+          <li><svg class="fmark fmark--skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>Skipped this month</li>
+          <li><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 12H6M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Still unpaid</li>
+        </ul>
+      </div>
+      <ol class="flip" data-in aria-label="Four bills and their status">
+      <li class="fcard fcard--flip" style="--i:0" aria-label="Electricity, 42,18 €: due, then marked paid on 23 September."><div class="fcard__inner" aria-hidden="true"><div class="fface fface--front"><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 12H6M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fname"><b>Electricity</b><small>Due in 2 days</small></span><span class="famt">42,18 €</span></div><div class="fface fface--back fface--paid"><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12l5 5 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fname"><b>Electricity</b><small>Paid 23 Sep</small></span><span class="famt">42,18 €</span></div></div></li>
+      <li class="fcard fcard--flip" style="--i:1" aria-label="Water, 15,60 €: due, then marked paid on 23 September."><div class="fcard__inner" aria-hidden="true"><div class="fface fface--front"><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 12H6M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fname"><b>Water</b><small>Due in 4 days</small></span><span class="famt">15,60 €</span></div><div class="fface fface--back fface--paid"><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12l5 5 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fname"><b>Water</b><small>Paid 23 Sep</small></span><span class="famt">15,60 €</span></div></div></li>
+      <li class="fcard fcard--flip" style="--i:2" aria-label="Parking, 12,00 €: due, then skipped this month."><div class="fcard__inner" aria-hidden="true"><div class="fface fface--front"><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 12H6M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fname"><b>Parking</b><small>Due in 9 days</small></span><span class="famt">12,00 €</span></div><div class="fface fface--back fface--skip"><svg class="fmark fmark--skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg><span class="fname"><b>Parking</b><small>Skipped this month</small></span><span class="famt">12,00 €</span></div></div></li>
+      <li class="fcard" style="--i:3" aria-label="Internet, 33,36 €: still unpaid, due in 6 days."><div class="fcard__inner" aria-hidden="true"><div class="fface fface--front"><svg class="fmark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 12H6M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fname"><b>Internet</b><small>Due in 6 days</small></span><span class="famt">33,36 €</span></div></div></li>
+      </ol>
+    </div>
   </div>
-  <p class="foot">Muuka tracks the bills you pay. It does not connect to a bank and cannot pay anything.</p>
+</section>
+
+<!-- S3 Kept for the year -->
+<section class="year" id="year" aria-labelledby="h-year">
+  <div class="card card--wide rise" data-in>
+    <div class="card__text">
+      <h2 class="h2" id="h-year">Month by month,<br>to the cent.</h2>
+      <p class="body">Every month becomes a card: what you marked paid, what you never did, kept in plain sight. A past month can still be marked paid, late.</p>
+      <p class="figure mono">−48,20 € vs July</p>
+    </div>
+    <div class="phone year__back" style="--i:0">
+      <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+      <div class="phone__body"></div>
+      <div class="phone__glass"><div class="phone__screen"><img src="img/screens/calendar.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="Muuka Calendar: the year as a list of month cards, each with its total."></div></div>
+    </div>
+    <div class="phone year__front" style="--i:1.5">
+      <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+      <div class="phone__body"></div>
+      <div class="phone__glass"><div class="phone__screen"><img src="img/screens/month.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="One month's card: every bill to the cent and the difference against the month before."></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 Every kind of bill -->
+<section class="bills" id="bills" aria-labelledby="h-bills">
+  <h2 class="sr" id="h-bills">Every kind of bill</h2>
+  <div class="bills__grid">
+    <article class="card card--bill rise" data-in style="--i:0">
+      <h3 class="h3">One bill, three fields</h3>
+      <p class="p">Name, amount, category. A due day if you want the reminder.</p>
+      <div class="phone">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/add.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="The add-bill form: name, amount and due day, with category and cost options."></div></div>
+      </div>
+    </article>
+    <article class="card card--bill rise" data-in style="--i:1">
+      <h3 class="h3">Amounts that change</h3>
+      <p class="p">The estimate is a starting point. You enter the real amount when you mark it paid. Instalment plans count their payments.</p>
+      <div class="phone">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/confirm-tall.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="The confirm sheet for Electricity with the amount 42,18 € ready to change, and the button “I paid this bill”."></div></div>
+      </div>
+    </article>
+    <article class="card card--bill card--hang rise" data-in style="--i:2">
+      <h3 class="h3">Not this month</h3>
+      <p class="p">“I don't have to pay this month” moves it to its own group. Stop tracking a bill without losing its history.</p>
+      <div class="phone">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/home-skipped.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="Muuka Home with a “Skipped this month” group below the unpaid bills."></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- S5 Made to be yours -->
+<section class="yours" id="yours" aria-labelledby="h-yours">
+  <h2 class="sr" id="h-yours">Made to be yours</h2>
+  <div class="yours__grid">
+    <article class="card card--small rise" data-in style="--i:0">
+      <h3 class="h3 h3--s">Dark, with a nudge</h3>
+      <p class="p p--s">Dark follows your phone. Reminders two days before and on the day, only if you turn them on.</p>
+      <div class="phone">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/home-dark.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="Muuka Home in dark mode, with an iOS reminder notification that a bill is due in two days."></div></div>
+      </div>
+    </article>
+    <article class="card card--small card--pair rise" data-in style="--i:1">
+      <h3 class="h3 h3--s">Clean or Colorful</h3>
+      <p class="p p--s">Two themes: Clean, or one where every category has its own color. Both in light and dark.</p>
+      <div class="pair">
+        <div class="phone">
+          <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+          <div class="phone__body"></div>
+          <div class="phone__glass"><div class="phone__screen"><img src="img/screens/paid.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="Muuka Paid in the Clean theme: the bills marked paid this month, category tiles above the list."></div></div>
+        </div>
+        <div class="phone">
+          <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+          <div class="phone__body"></div>
+          <div class="phone__glass"><div class="phone__screen"><img src="img/screens/paid-colorful.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="Muuka Paid in the Colorful theme, each category tile in its own color."></div></div>
+        </div>
+      </div>
+    </article>
+    <article class="card card--small rise" data-in style="--i:2">
+      <h3 class="h3 h3--s">132 currencies</h3>
+      <p class="p p--s">Written the way your country writes them. Only how amounts look; Muuka never converts a number.</p>
+      <div class="phone">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/currency.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="The Currency screen: a search field and currencies written the way each country writes them."></div></div>
+      </div>
+    </article>
+    <article class="card card--small rise" data-in style="--i:3">
+      <h3 class="h3 h3--s">On your next phone</h3>
+      <p class="p p--s">Sign in with Apple is optional. With it, your bills follow you to a new phone.</p>
+      <div class="phone phone--account">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen"><img src="img/screens/settings-account.webp?v=2" width="786" height="1704" loading="lazy" decoding="async" alt="Settings, Account: signed in with Apple, with Sign out and Delete account."></div></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- S6 What Muuka is not -->
+<section class="not" id="not" aria-labelledby="h-not">
+  <div class="not__inner soft" data-in>
+    <h2 class="h2 h2--not" id="h-not">What Muuka is not</h2>
+    <ul class="nots">
+      <li><svg class="skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>It never connects to your bank.</li>
+      <li><svg class="skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>It never pays a bill. You do, the way you already do.</li>
+      <li><svg class="skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>It does not budget, and it does not convert money.</li>
+      <li><svg class="skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>It shows no ads and runs no analytics or tracking.</li>
+      <li><svg class="skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>Reminders come only if you turn them on, and they never leave your phone.</li>
+      <li><svg class="skip" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.98 2.98" stroke-linecap="round"/></svg>Nothing in it is kept from you: delete your account and everything in it from Settings, any time.</li>
+    </ul>
+    <a class="link" href="privacy.html">Read the privacy policy</a>
+  </div>
+</section>
+
+<!-- S7 The empty page -->
+<section class="done" id="done" aria-labelledby="h-done">
+  <div class="done__inner">
+    <div class="done__text">
+      <p class="label">Home, when everything is paid</p>
+      <h2 class="h2" id="h-done">Home is built<br>to be empty.</h2>
+    </div>
+    <div class="done__phone">
+      <div class="phone phone--lime s7">
+        <span class="phone__btn phone__btn--action"></span><span class="phone__btn phone__btn--up"></span><span class="phone__btn phone__btn--down"></span><span class="phone__btn phone__btn--power"></span>
+        <div class="phone__body"></div>
+        <div class="phone__glass"><div class="phone__screen">
+          <img class="s7__base" src="img/screens/home-empty.webp?v=2" srcset="img/screens/home-empty.webp?v=2 786w, img/screens/home-empty@3x.webp?v=2 1179w" sizes="(min-width: 1024px) 311px, 238px" width="786" height="1704" loading="lazy" decoding="async" alt="Muuka Home with nothing left to pay and the line of the day below.">
+          <i class="s7__ov s7__veil" aria-hidden="true"></i>
+          <img class="s7__ov s7__sub" src="img/screens/s7-subtitle.webp?v=2" width="640" height="56" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__head" src="img/screens/s7-header.webp?v=2" width="786" height="96" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row" style="--y:284;--i:0" src="img/screens/s7-row-1.webp?v=2" width="682" height="138" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row" style="--y:353;--i:1" src="img/screens/s7-row-2.webp?v=2" width="682" height="138" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row" style="--y:421.5;--i:2" src="img/screens/s7-row-3.webp?v=2" width="682" height="138" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row" style="--y:490.5;--i:3" src="img/screens/s7-row-4.webp?v=2" width="682" height="138" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row" style="--y:559;--i:4" src="img/screens/s7-row-5.webp?v=2" width="682" height="138" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row" style="--y:628;--i:5" src="img/screens/s7-row-6.webp?v=2" width="682" height="138" loading="lazy" decoding="async" alt="" aria-hidden="true">
+          <img class="s7__ov s7__row s7__row--last" style="--y:697;--i:6" src="img/screens/s7-row-7.webp?v=2" width="682" height="136" loading="lazy" decoding="async" alt="" aria-hidden="true">
+        </div></div>
+      </div>
+    </div>
+    <div class="done__ask">
+      <a class="badge badge--l" href="https://apps.apple.com/app/muuka/id6813149654" aria-label="Download Muuka on the App Store"><img src="img/app-store-badge.svg" width="168" height="56" alt=""></a>
+      <p class="trust">Free · No bank connection · No ads</p>
+      <a class="qr" href="https://apps.apple.com/app/muuka/id6813149654" aria-label="Muuka on the App Store">
+        <img src="img/qr.svg" width="88" height="88" loading="lazy" alt="QR code linking to Muuka on the App Store">
+        <span class="mono">Scan to open the App Store</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 </main>
-<script>
-  var d = new Date();
-  document.getElementById('today').textContent =
-    d.toLocaleDateString('en-US', { month: 'long' }) + ' ' + d.getDate() + ' ' + d.getFullYear();
-</script>
+
+<footer class="foot">
+  <nav class="foot__nav" aria-label="Footer">
+    <a class="link" href="support.html">Support</a>
+    <a class="link" href="privacy.html">Privacy</a>
+    <a class="link" href="mailto:leelo.studio@gmail.com" aria-label="Email Leelo Studio">leelo.studio@gmail.com</a>
+    <a class="link" href="https://apps.apple.com/app/muuka/id6813149654" aria-label="Muuka on the App Store">App Store</a>
+  </nav>
+  <p class="foot__meta"><span class="mono">© 2026 Leelo Studio</span><span>Made by Goran Vrbanić Trtinjak, who uses it every month.</span></p>
+</footer>
+
 </body>
 </html>
